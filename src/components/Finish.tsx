@@ -1,0 +1,31 @@
+import type { Rating } from "../quiz.type"
+
+type FinishProps = {
+    ratings: Record<number, Rating>,
+    onFinish: () => void
+}
+
+export default function Finish(props : FinishProps){
+
+    const goodCount = Object.values(props.ratings).filter(record => {
+        return record === "good"
+    }).length
+
+    const partiallyCount = Object.values(props.ratings).filter(record => {
+        return record === "partially"
+    }).length
+
+    const badCount = Object.values(props.ratings).filter(record => {
+        return record === "bad"
+    }).length
+
+    return(
+        <section>
+            <h1>Training completed!</h1>
+            <p>Good: {goodCount}</p>
+            <p>Partially: {partiallyCount}</p>
+            <p>Bad: {badCount}</p>
+            <button onClick={props.onFinish}>Start Again</button>
+        </section>
+    )
+}

@@ -1,0 +1,70 @@
+/* Training container: width, centering and spacing. */
+.training {
+  max-width: 720px;
+  margin: 48px auto 0;
+  padding: 24px;
+  text-align: left;
+}
+
+/* Rating buttons are arranged in a row. */
+.rating-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.rating-button,
+.topic-button {
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  padding: 8px 16px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.rating-button--good {
+  background-color: #00a63e;
+  color: white;
+}
+
+.rating-button--partially {
+  background-color: #d08700;
+  color: white;
+}
+
+.rating-button--bad {
+  background-color: #e7000b;
+  color: white;
+}
+
+.topic-button {
+  color: #101828;
+  border-color: #d1d5dc;
+}
+
+.topic-button--selected {
+  background-color: #4f39f6;
+  color: white;
+  border-color: #4f39f6;
+}
+
+/* Shared appearance for Start training, Previous and Next / Finish. */
+.primary-button {
+  margin-top: 24px;
+  border-radius: 8px;
+  padding: 8px 20px;
+  background-color: #4f39f6;
+  color: white;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid #4f39f6;
+  outline-offset: 3px;
+}

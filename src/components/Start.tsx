@@ -20,17 +20,15 @@ export default function Start(props: StartProps){
         <section>
             <ul>
                 {topics.map(topic => {
-                    return <li key={topic.id}><button className={`border rounded-lg px-4 py-2 cursor-pointer ${
-                        currentTopic === topic.id
-                            ? "bg-indigo-600 text-white border-indigo-600"
-                            : "bg-white text-gray-900 border-gray-300"
+                    return <li key={topic.id}><button className={`topic-button ${
+                        currentTopic === topic.id ? "topic-button--selected" : ""
                     }`} 
               onClick={() => setCurrentTopic(topic.id)}>{topic.label}</button></li>
                 })}
             </ul>
             <button 
             disabled={currentTopic === null}
-            className="mt-6 rounded-lg bg-indigo-600 px-5 py-2 text-white cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+            className="primary-button"
             onClick={() => {if(currentTopic === null) return;
             props.onStart(currentTopic)}}>Start training</button>
         </section>

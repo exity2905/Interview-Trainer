@@ -64,37 +64,31 @@ export default function Training () {
   const question = filtredQuestions[currentQuestion]
  
   return (
-    <div className="max-w-[720px] mx-auto mt-12 p-6 text-left">
+    <div className="training">
       <QuestionCard question={question} questionNumber={currentQuestion + 1} questionsAmount={filtredQuestions.length}/>
       {answerShowed ? (
         <div>
           <p>{question.explanation}</p>
           <p>How well did you answer?</p>
-          <div className="flex gap-3 mt-4">
+          <div className="rating-buttons">
             <button 
-            className={`border rounded-lg px-4 py-2 cursor-pointer ${
-              ratings[question.id] === "good"
-                ? "bg-green-600 text-white"
-                : "bg-white"
-              }`}
+            className={`rating-button ${
+              ratings[question.id] === "good" ? "rating-button--good" : ""
+            }`}
               onClick={() => setRatings(previous => ({...previous, [question.id]: "good"}))}>
                 Good
             </button>
             <button 
-            className={`border rounded-lg px-4 py-2 cursor-pointer ${
-              ratings[question.id] === "partially"
-                ? "bg-yellow-600 text-white"
-                : "bg-white"
-              }`}
+            className={`rating-button ${
+              ratings[question.id] === "partially" ? "rating-button--partially" : ""
+            }`}
               onClick={() => setRatings(previous => ({...previous, [question.id]: "partially"}))}>
                 Partially
             </button>
             <button 
-            className={`border rounded-lg px-4 py-2 cursor-pointer ${
-              ratings[question.id] === "bad"
-                ? "bg-red-600 text-white"
-                : "bg-white"
-              }`}
+            className={`rating-button ${
+              ratings[question.id] === "bad" ? "rating-button--bad" : ""
+            }`}
               onClick={() => setRatings(previous => ({...previous, [question.id]: "bad"}))}>
                 Bad
             </button>
@@ -107,7 +101,7 @@ export default function Training () {
         setCurrentQuestion(previous => previous - 1);
         setAnswerShowed(false);}}
         disabled={currentQuestion === 0}
-        className="mt-6 rounded-lg bg-indigo-600 px-5 py-2 text-white cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed">
+        className="primary-button">
           Previous
       </button>
       <button 
@@ -118,7 +112,7 @@ export default function Training () {
             setIsfinished(true)
           }}} 
           disabled={ratings[question.id] === undefined}
-          className="mt-6 rounded-lg bg-indigo-600 px-5 py-2 text-white cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed">
+          className="primary-button">
             {currentQuestion + 1 === filtredQuestions.length ? "Finish" : "Next"}   
       </button>
     </div>

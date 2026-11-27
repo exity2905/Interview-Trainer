@@ -30,6 +30,7 @@ export default function Start(props: StartProps){
             </ul>
             <button 
             disabled={currentTopic === null}
+            className="mt-6 rounded-lg bg-indigo-600 px-5 py-2 text-white cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             onClick={() => {if(currentTopic === null) return;
             props.onStart(currentTopic)}}>Start training</button>
         </section>

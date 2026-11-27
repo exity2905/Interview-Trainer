@@ -1,19 +1,22 @@
 import QuestionCard from "./QuestionCard"
-import { questions } from "../questions"
 import { useState } from "react"
-import type { Rating } from "../quiz.type"
+import type { Question, Rating } from "../quiz.type"
 import type { Topic } from "../quiz.type"
 import Finish from "./Finish"
 import Start from "./Start"
 
+
+
 export default function Training () {
   const [currentQuestion, setCurrentQuestion] = useState(0)
   const [answerShowed, setAnswerShowed] = useState<boolean>(false)
-  
+  const [questions, setQuestions] = useState<Question[]>([])
   const [ratings, setRatings] = useState<Record<number, Rating>>({})
   const [isFinished, setIsfinished] = useState<boolean>(false)
   const [isStart, setIsStart] = useState<boolean>(true)
   const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null)
+
+  
 
   function handleFinish(){
     setCurrentQuestion(0)
@@ -24,9 +27,27 @@ export default function Training () {
     setIsStart(true)
   }
 
-  function handleStart(topic: Topic){
-    setSelectedTopic(topic)
-    setIsStart(false)
+  async function handleStart(topic: Topic){
+    try {
+      const response = await fetch("http://localhost:3001/questions")
+
+      if(!response.ok){
+        throw new Error("Failed to load questions"); 
+      }
+
+      const data = await response.json()
+
+      setQuestions(data)
+
+      setSelectedTopic(topic)
+      setIsStart(false)
+
+    } catch (error) {
+      console.error(error);
+    }
+    
+
+    
   }
 
   if(isStart){

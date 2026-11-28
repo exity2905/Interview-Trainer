@@ -31,11 +31,11 @@ export default function Training () {
 
   async function handleStart(topic: Topic){
     setSelectedTopic(topic)
-    
+
     try {
       setIsError(false)
       setIsLoading(true)
-      const response = await fetch("http://localhost:3001/questions")
+      const response = await fetch(`http://localhost:3001/questions?topic=${topic}`)
 
       if(!response.ok){
         throw new Error("Failed to load questions"); 

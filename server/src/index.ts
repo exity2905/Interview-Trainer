@@ -14,8 +14,10 @@ app.get("/health", (req, res) => {
 
 app.get("/questions", async (req, res) => {
   try {
+    const topic = req.query.topic
     const result = await pool.query(
-      "SELECT id, topic, text, explanation FROM questions ORDER BY id"
+      "SELECT id, topic, text, explanation FROM questions WHERE topic = $1 ORDER BY id",
+  [   topic]
     );
 
     res.json(result.rows);

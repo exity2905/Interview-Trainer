@@ -1,3 +1,5 @@
+import styles from "./Training.module.css"
+import buttons from "../styles/buttons.module.css"
 import QuestionCard from "./QuestionCard"
 import { useState } from "react"
 import type { Question, Rating } from "../quiz.type"
@@ -90,30 +92,30 @@ export default function Training () {
   const question = filtredQuestions[currentQuestion]
  
   return (
-    <div className="training">
+    <div className={styles.training}>
       <QuestionCard question={question} questionNumber={currentQuestion + 1} questionsAmount={filtredQuestions.length}/>
       {answerShowed ? (
         <div>
           <p>{question.explanation}</p>
           <p>How well did you answer?</p>
-          <div className="rating-buttons">
+          <div className={styles.ratingButtons}>
             <button 
-            className={`rating-button ${
-              ratings[question.id] === "good" ? "rating-button--good" : ""
+            className={`${styles.ratingButton} ${
+              ratings[question.id] === "good" ? styles.good : ""
             }`}
               onClick={() => setRatings(previous => ({...previous, [question.id]: "good"}))}>
                 Good
             </button>
             <button 
-            className={`rating-button ${
-              ratings[question.id] === "partially" ? "rating-button--partially" : ""
+            className={`${styles.ratingButton} ${
+              ratings[question.id] === "partially" ? styles.partially : ""
             }`}
               onClick={() => setRatings(previous => ({...previous, [question.id]: "partially"}))}>
                 Partially
             </button>
             <button 
-            className={`rating-button ${
-              ratings[question.id] === "bad" ? "rating-button--bad" : ""
+            className={`${styles.ratingButton} ${
+              ratings[question.id] === "bad" ? styles.bad : ""
             }`}
               onClick={() => setRatings(previous => ({...previous, [question.id]: "bad"}))}>
                 Bad
@@ -127,7 +129,7 @@ export default function Training () {
         setCurrentQuestion(previous => previous - 1);
         setAnswerShowed(false);}}
         disabled={currentQuestion === 0}
-        className="primary-button">
+        className={buttons.primaryButton}>
           Previous
       </button>
       <button 
@@ -138,7 +140,7 @@ export default function Training () {
             setIsfinished(true)
           }}} 
           disabled={ratings[question.id] === undefined}
-          className="primary-button">
+          className={buttons.primaryButton}>
             {currentQuestion + 1 === filtredQuestions.length ? "Finish" : "Next"}   
       </button>
     </div>

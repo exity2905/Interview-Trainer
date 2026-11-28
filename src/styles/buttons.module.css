@@ -1,0 +1,13 @@
+.primaryButton {
+  margin-top: 24px;
+  border-radius: 8px;
+  padding: 8px 20px;
+  background-color: #4f39f6;
+  color: white;
+  cursor: pointer;
+}
+
+.primaryButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

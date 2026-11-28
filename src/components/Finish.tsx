@@ -1,3 +1,4 @@
+import styles from "./Finish.module.css"
 import type { Rating } from "../quiz.type"
 
 type FinishProps = {
@@ -20,7 +21,7 @@ export default function Finish(props : FinishProps){
     }).length
 
     return(
-        <section>
+        <section className={styles.finish}>
             <h1>Training completed!</h1>
             <p>Good: {goodCount}</p>
             <p>Partially: {partiallyCount}</p>

@@ -1,3 +1,4 @@
+import styles from "./QuestionCard.module.css"
 import type { Question } from "../quiz.type"
 
 type QuestionCardProps = {
@@ -8,7 +9,7 @@ type QuestionCardProps = {
 
 export default function QuestionCard(props: QuestionCardProps){
     return(
-      <div>
+      <div className={styles.questionCard}>
         <p>{props.questionNumber}/{props.questionsAmount}</p>
         <h2>{props.question.text}</h2>
       </div>  

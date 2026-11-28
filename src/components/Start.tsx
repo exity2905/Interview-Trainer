@@ -1,3 +1,5 @@
+import styles from "./Start.module.css"
+import buttons from "../styles/buttons.module.css"
 import type { Topic } from "../quiz.type" 
 import { useState } from "react"
 
@@ -20,15 +22,15 @@ export default function Start(props: StartProps){
         <section>
             <ul>
                 {topics.map(topic => {
-                    return <li key={topic.id}><button className={`topic-button ${
-                        currentTopic === topic.id ? "topic-button--selected" : ""
+                    return <li key={topic.id}><button className={`${styles.topicButton} ${
+                        currentTopic === topic.id ? styles.selected : ""
                     }`} 
               onClick={() => setCurrentTopic(topic.id)}>{topic.label}</button></li>
                 })}
             </ul>
             <button 
             disabled={currentTopic === null}
-            className="primary-button"
+            className={buttons.primaryButton}
             onClick={() => {if(currentTopic === null) return;
             props.onStart(currentTopic)}}>Start training</button>
         </section>

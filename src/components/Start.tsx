@@ -24,11 +24,12 @@ export default function Start(props: StartProps) {
             <ul className={styles.startContainer}>
                 {topics.map(topic => {
                     return (
-                        <div className={styles.topicCard}>
+                        <div className={`${styles.topicCard} ${
+                            currentTopic === topic.id ? styles.selected : ""
+                        }`}>
                             <img src={topic.image} alt="topic picture" className={styles.topicImage} />
                             <li key={topic.id}>
-                                <button className={`${styles.topicButton} ${currentTopic === topic.id ? styles.selected : ""
-                                    }`}
+                                <button className={styles.topicButton}
                                     onClick={() => setCurrentTopic(topic.id)}>{topic.label}</button>
                             </li>
                         </div>

@@ -97,7 +97,7 @@ export default function Training() {
       <QuestionCard question={question} questionNumber={currentQuestion + 1} questionsAmount={filtredQuestions.length} />
       {answerShowed ? (
         <div>
-          <p>{question.explanation}</p>
+          <p className={styles.explanation}>{question.explanation}</p>
           <p>How well did you answer?</p>
           <div className={styles.ratingButtons}>
             <button

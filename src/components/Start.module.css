@@ -1,3 +1,17 @@
+.startContainer {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.topicCard{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
 .topicButton {
   border: 1px solid currentColor;
   border-radius: 8px;
@@ -7,6 +21,15 @@
   color: #101828;
   border-color: #d1d5dc;
 }
+
+.topicImage {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
 
 .selected {
   background-color: #4f39f6;

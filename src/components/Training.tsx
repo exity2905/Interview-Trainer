@@ -9,7 +9,7 @@ import Start from "./Start"
 
 
 
-export default function Training () {
+export default function Training() {
   const [currentQuestion, setCurrentQuestion] = useState<number>(0)
   const [answerShowed, setAnswerShowed] = useState<boolean>(false)
   const [questions, setQuestions] = useState<Question[]>([])
@@ -20,9 +20,9 @@ export default function Training () {
   const [isLoading, setIsLoading] = useState<boolean>(false)
   const [isError, setIsError] = useState<boolean>(false)
 
-  
 
-  function handleFinish(){
+
+  function handleFinish() {
     setCurrentQuestion(0)
     setIsfinished(false)
     setAnswerShowed(false)
@@ -31,7 +31,7 @@ export default function Training () {
     setIsStart(true)
   }
 
-  async function handleStart(topic: Topic){
+  async function handleStart(topic: Topic) {
     setSelectedTopic(topic)
 
     try {
@@ -39,8 +39,8 @@ export default function Training () {
       setIsLoading(true)
       const response = await fetch(`http://localhost:3001/questions?topic=${topic}`)
 
-      if(!response.ok){
-        throw new Error("Failed to load questions"); 
+      if (!response.ok) {
+        throw new Error("Failed to load questions");
       }
 
       const data = await response.json()
@@ -54,94 +54,94 @@ export default function Training () {
     } catch (error) {
       setIsError(true)
       console.error(error);
-    }finally{
+    } finally {
       setIsLoading(false)
     }
-    
+
   }
 
-  if(isLoading){
-   return <p>Loading...</p>
+  if (isLoading) {
+    return <p>Loading...</p>
   }
 
-  if(isStart){
+  if (isStart) {
     return (
-    <section>
-      <Start onStart={handleStart} />
-      {isError && (
-        <div>
-          <p>Failed to load questions</p>
-          <button onClick={() => {
-            if(selectedTopic === null) return
-            handleStart(selectedTopic); setIsError(false)}}>Try again</button>
-        </div>
+      <section>
+        <Start onStart={handleStart} />
+        {isError && (
+          <div>
+            <p>Failed to load questions</p>
+            <button onClick={() => {
+              if (selectedTopic === null) return
+              handleStart(selectedTopic); setIsError(false)
+            }}>Try again</button>
+          </div>
         )
-      }
-      
-    </section>
-  )
+        }
+
+      </section>
+    )
   }
 
-  if(isFinished){
-    return <Finish ratings={ratings} onFinish={handleFinish}/>
+  if (isFinished) {
+    return <Finish ratings={ratings} onFinish={handleFinish} />
   }
   const filtredQuestions = questions.filter(question => {
     return question.topic === selectedTopic
   })
 
   const question = filtredQuestions[currentQuestion]
- 
+
   return (
     <div className={styles.training}>
-      <QuestionCard question={question} questionNumber={currentQuestion + 1} questionsAmount={filtredQuestions.length}/>
+      <QuestionCard question={question} questionNumber={currentQuestion + 1} questionsAmount={filtredQuestions.length} />
       {answerShowed ? (
         <div>
           <p>{question.explanation}</p>
           <p>How well did you answer?</p>
           <div className={styles.ratingButtons}>
-            <button 
-            className={`${styles.ratingButton} ${
-              ratings[question.id] === "good" ? styles.good : ""
-            }`}
-              onClick={() => setRatings(previous => ({...previous, [question.id]: "good"}))}>
-                Good
+            <button
+              className={`${styles.ratingButton} ${ratings[question.id] === "good" ? styles.good : ""
+                }`}
+              onClick={() => setRatings(previous => ({ ...previous, [question.id]: "good" }))}>
+              Good
             </button>
-            <button 
-            className={`${styles.ratingButton} ${
-              ratings[question.id] === "partially" ? styles.partially : ""
-            }`}
-              onClick={() => setRatings(previous => ({...previous, [question.id]: "partially"}))}>
-                Partially
+            <button
+              className={`${styles.ratingButton} ${ratings[question.id] === "partially" ? styles.partially : ""
+                }`}
+              onClick={() => setRatings(previous => ({ ...previous, [question.id]: "partially" }))}>
+              Partially
             </button>
-            <button 
-            className={`${styles.ratingButton} ${
-              ratings[question.id] === "bad" ? styles.bad : ""
-            }`}
-              onClick={() => setRatings(previous => ({...previous, [question.id]: "bad"}))}>
-                Bad
+            <button
+              className={`${styles.ratingButton} ${ratings[question.id] === "bad" ? styles.bad : ""
+                }`}
+              onClick={() => setRatings(previous => ({ ...previous, [question.id]: "bad" }))}>
+              Bad
             </button>
           </div>
         </div>
-      ) : 
-      <button onClick={() => setAnswerShowed(true)}>Show answer</button>}
-      <button 
-        onClick={() =>{ 
-        setCurrentQuestion(previous => previous - 1);
-        setAnswerShowed(false);}}
+      ) :
+        <button onClick={() => setAnswerShowed(true)}>Show answer</button>}
+      <button
+        onClick={() => {
+          setCurrentQuestion(previous => previous - 1);
+          setAnswerShowed(false);
+        }}
         disabled={currentQuestion === 0}
         className={buttons.primaryButton}>
-          Previous
+        Previous
       </button>
-      <button 
+      <button
         onClick={() => {
           setCurrentQuestion(previous => previous + 1);
           setAnswerShowed(false);
-          if(currentQuestion + 1 === filtredQuestions.length){
+          if (currentQuestion + 1 === filtredQuestions.length) {
             setIsfinished(true)
-          }}} 
-          disabled={ratings[question.id] === undefined}
-          className={buttons.primaryButton}>
-            {currentQuestion + 1 === filtredQuestions.length ? "Finish" : "Next"}   
+          }
+        }}
+        disabled={ratings[question.id] === undefined}
+        className={buttons.primaryButton}>
+        {currentQuestion + 1 === filtredQuestions.length ? "Finish" : "Next"}
       </button>
     </div>
   )

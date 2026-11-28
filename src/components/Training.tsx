@@ -8,13 +8,15 @@ import Start from "./Start"
 
 
 export default function Training () {
-  const [currentQuestion, setCurrentQuestion] = useState(0)
+  const [currentQuestion, setCurrentQuestion] = useState<number>(0)
   const [answerShowed, setAnswerShowed] = useState<boolean>(false)
   const [questions, setQuestions] = useState<Question[]>([])
   const [ratings, setRatings] = useState<Record<number, Rating>>({})
   const [isFinished, setIsfinished] = useState<boolean>(false)
   const [isStart, setIsStart] = useState<boolean>(true)
   const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null)
+  const [isLoading, setIsLoading] = useState<boolean>(false)
+  const [isError, setIsError] = useState<boolean>(false)
 
   
 
@@ -28,7 +30,11 @@ export default function Training () {
   }
 
   async function handleStart(topic: Topic){
+    setSelectedTopic(topic)
+    
     try {
+      setIsError(false)
+      setIsLoading(true)
       const response = await fetch("http://localhost:3001/questions")
 
       if(!response.ok){
@@ -41,17 +47,37 @@ export default function Training () {
 
       setSelectedTopic(topic)
       setIsStart(false)
+      setIsLoading(false)
 
     } catch (error) {
+      setIsError(true)
       console.error(error);
+    }finally{
+      setIsLoading(false)
     }
-    
-
     
   }
 
+  if(isLoading){
+   return <p>Loading...</p>
+  }
+
   if(isStart){
-    return <Start onStart={handleStart}/>
+    return (
+    <section>
+      <Start onStart={handleStart} />
+      {isError && (
+        <div>
+          <p>Failed to load questions</p>
+          <button onClick={() => {
+            if(selectedTopic === null) return
+            handleStart(selectedTopic); setIsError(false)}}>Try again</button>
+        </div>
+        )
+      }
+      
+    </section>
+  )
   }
 
   if(isFinished){

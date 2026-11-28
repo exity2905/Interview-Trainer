@@ -1,5 +1,5 @@
 import express from "express";
-import { questions } from "./questions"
+import { pool } from "./db";
 import cors from "cors";
 
 const app = express();
@@ -12,8 +12,20 @@ app.get("/health", (req, res) => {
   res.json({messege: "Server is running"});
 });
 
-app.get("/questions", (req, res) => {
-  res.json(questions);
+app.get("/questions", async (req, res) => {
+  try {
+    const result = await pool.query(
+      "SELECT id, topic, text, explanation FROM questions ORDER BY id"
+    );
+
+    res.json(result.rows);
+  } catch (error) {
+    console.error("Failed to load questions:", error);
+
+    res.status(500).json({
+      message: "Failed to load questions",
+    });
+  }
 });
 app.listen(3001, () => {
   console.log("Server: http://localhost:3001");

@@ -1,4 +1,10 @@
-export type Topic = "javascript-basics" | "arrays-and-objects" | "functions" | "async";
+export type Topic = string;
+
+export type TopicItem = {
+  id: Topic;
+  label: string;
+  image_url: string | null;
+};
 
 export type Question = {
     topic: Topic,

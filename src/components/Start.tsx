@@ -1,7 +1,10 @@
-import styles from "./Start.module.css"
+import styles from "./Selection.module.css"
 import buttons from "../styles/buttons.module.css"
 import type { Topic } from "../quiz.type"
-import { useState } from "react"
+import type { TopicItem } from "../quiz.type"
+import { useEffect, useState } from "react"
+import { useParams } from "react-router-dom"
+
 
 
 type StartProps = {
@@ -9,28 +12,43 @@ type StartProps = {
 }
 
 export default function Start(props: StartProps) {
-    const topics: { id: Topic; label: string; image: string }[] = [
-        { id: "javascript-basics", label: "JavaScript Basics", image: "./images/topics/javascript-basics.png" },
-        { id: "arrays-and-objects", label: "Arrays and Objects", image: "./images/topics/arrays-and-objects.png" },
-        { id: "functions", label: "Functions", image: "./images/topics/functions.png" },
-        { id: "async", label: "Asynchronous JavaScript", image: "./images/topics/async.png" },
-    ];
+   
+    const { technology } = useParams();
 
     const [currentTopic, setCurrentTopic] = useState<Topic | null>(null)
+    const [topics, setTopics] = useState<TopicItem[]>([])
+
+    useEffect(() => {
+        async function loadTopics() {
+            try {
+                const response = await fetch(`http://localhost:3001/topics?technology=${technology}`)
+                if (!response.ok) {
+                    throw new Error("Failed to load questions");
+                }
+                const data = await response.json()
+                setTopics(data)
+            } catch (error) {
+                console.error("Failed to load topics:", error);
+            }
+        }
+        loadTopics()
+        
+    }, [technology])
 
     return (
         <section>
             <h1>Choose a topic</h1>
-            <ul className={styles.startContainer}>
+            <ul className={styles.grid}>
                 {topics.map(topic => {
                     return (
-                        <div className={`${styles.topicCard} ${
+                        <div className={`${styles.card} ${
                             currentTopic === topic.id ? styles.selected : ""
                         }`}>
-                            <img src={topic.image} alt="topic picture" className={styles.topicImage} />
+                            {topic.image_url && <img src={topic.image_url} alt="topic picture" className={styles.image} />}
                             <li key={topic.id}>
-                                <button className={styles.topicButton}
-                                    onClick={() => setCurrentTopic(topic.id)}>{topic.label}</button>
+                                <button className={styles.button}
+                                    onClick={() => setCurrentTopic(topic.id)}>{topic.label}
+                                </button>
                             </li>
                         </div>
                     )

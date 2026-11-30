@@ -1,0 +1,170 @@
+[
+  {
+    "technology": "typescript",
+    "id": "types",
+    "label": "Types and Inference",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Types and Inference. A large yellow badge bearing a crisp black colon symbol ':' and small string/number glyphs arranged as two typed values in a dark editor. An understated violet arrow connects an unlabelled value to a clearly typed value. Main idea: assigning and inferring types.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-f7fb78a4-2a02-430d-8a76-da03c5af785f.png",
+    "url": "/images/topics/typescript/types.png"
+  },
+  {
+    "technology": "typescript",
+    "id": "interfaces",
+    "label": "Objects and Interfaces",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Objects and Interfaces. A large yellow foreground badge with black curly braces { }, beside a violet outline blueprint of an object with three neatly aligned property slots and connecting lines. Main idea: a reusable object contract.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-d97a9974-9957-49fd-827d-0e06a5d6bd9e.png",
+    "url": "/images/topics/typescript/interfaces.png"
+  },
+  {
+    "technology": "typescript",
+    "id": "generics",
+    "label": "Generics and Narrowing",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Generics and Narrowing. A large yellow badge with exact black symbol <T>. Behind it, a violet branching path separates one general value into two clearly distinct type shapes, a circle and a square. Main idea: generic type placeholders and narrowing.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-1b71382d-8d28-4c85-a587-3cdf44414bee.png",
+    "url": "/images/topics/typescript/generics.png"
+  },
+  {
+    "technology": "react",
+    "id": "components",
+    "label": "Components and Props",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Components and Props. A graphite browser panel containing three nested outlined component cards, with violet connector arrows from a parent card to two children. A large yellow foreground badge contains a black stylized React atom mark. Main idea: component hierarchy and downward data flow.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-df508a0a-49c8-4f29-b23f-a37cfad99690.png",
+    "url": "/images/topics/react/components.png"
+  },
+  {
+    "technology": "react",
+    "id": "state",
+    "label": "State and Updates",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: State and Updates. Two small dark UI counter panels showing exact digits 0 and 1 connected by a violet update arrow. A large yellow foreground badge contains a black circular refresh arrow. Main idea: state update rerenders the UI.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-b318f2d5-4a5b-4b22-926c-ac526eb37723.png",
+    "url": "/images/topics/react/state.png"
+  },
+  {
+    "technology": "react",
+    "id": "effects",
+    "label": "Effects and Refs",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Effects and Refs. A dark UI component panel linked by a violet cable to a small external browser-window icon. A large yellow foreground badge contains a black chain-link symbol, with a small violet pointer arrow. Main idea: effects synchronize with external systems and refs point to nodes.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-c37b774b-5a3a-4279-8e90-46c0d63b9ea5.png",
+    "url": "/images/topics/react/effects.png"
+  },
+  {
+    "technology": "html",
+    "id": "semantics",
+    "label": "Semantic HTML",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Semantic HTML. A dark browser page split into clearly visible header, navigation, main article, and footer regions using clean violet outline blocks. A large yellow foreground badge bears exact black symbol </>. Main idea: meaningful page structure.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-7ba9960c-9461-4772-b084-63bbed10257e.png",
+    "url": "/images/topics/html/semantics.png"
+  },
+  {
+    "technology": "html",
+    "id": "forms",
+    "label": "Forms and Validation",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Forms and Validation. A dark form panel with two aligned rounded input fields, a checkbox and a violet submit strip. A large yellow foreground badge contains a bold black checkmark. Main idea: accessible forms and validation. No labels or body text.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-4cce80dc-e7b4-4efb-afeb-a6eabfacea4d.png",
+    "url": "/images/topics/html/forms.png"
+  },
+  {
+    "technology": "html",
+    "id": "accessibility",
+    "label": "Accessibility and Media",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Accessibility and Media. A dark media panel containing a simple image thumbnail with play triangle, beside a subtle violet keyboard focus outline. A large yellow foreground badge contains the recognizable black universal accessibility person-in-circle symbol. Main idea: inclusive access to media.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-6b8c105d-c176-457d-9c81-8f07811fd137.png",
+    "url": "/images/topics/html/accessibility.png"
+  },
+  {
+    "technology": "css",
+    "id": "box-model",
+    "label": "Box Model and Sizing",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Box Model and Sizing. Four concentric nested rectangles representing content, padding, border, margin, with precise violet measurement arrows. Large yellow foreground badge has a black outlined square inside corner dimension marks. Main idea: CSS box model. No written labels.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-dd36e2b4-96c1-4861-b7d1-16fc745ca9a3.png",
+    "url": "/images/topics/css/box-model.png"
+  },
+  {
+    "technology": "css",
+    "id": "layout",
+    "label": "Flexbox and Grid",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Flexbox and Grid. A dark panel divided into a neat three-column two-row grid of violet outline cards, beside a smaller single row of three aligned blocks. A large yellow foreground badge shows a black 2x2 grid icon. Main idea: grid and flex layouts.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-e6f95837-5ad2-4299-8080-40f95fa18253.png",
+    "url": "/images/topics/css/layout.png"
+  },
+  {
+    "technology": "css",
+    "id": "cascade",
+    "label": "Cascade and Responsive Design",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Cascade and Responsive Design. Three dark viewport silhouettes desktop tablet phone, decreasing sizes with content blocks rearranged from three columns to one column. Large yellow foreground badge with black stacked-layer symbol. Violet connector accents. Main idea: cascading styles and responsive layouts.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-6355152f-6b61-4b46-8a1f-5ca9fe2938c5.png",
+    "url": "/images/topics/css/cascade.png"
+  },
+  {
+    "technology": "nodejs",
+    "id": "runtime",
+    "label": "Runtime and Async I/O",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Runtime and Async I/O. A dark runtime panel with a violet circular event-loop arrow and two simple task queues. A large yellow foreground badge contains a black play triangle within a hexagonal outline. Main idea: event loop processes asynchronous work. Clear minimal diagrammatic illustration.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-3998c71e-988e-4d13-95ae-3fc847ad96fe.png",
+    "url": "/images/topics/nodejs/runtime.png"
+  },
+  {
+    "technology": "nodejs",
+    "id": "express",
+    "label": "Express and HTTP",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Express and HTTP. Two dark endpoint panels, a browser on the left and a server rack on the right, connected by two opposing violet request/response arrows. A large yellow foreground badge shows a black branching route symbol. Main idea: HTTP routing through Express.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-9f1d74b7-7b89-4318-b515-63b117284660.png",
+    "url": "/images/topics/nodejs/express.png"
+  },
+  {
+    "technology": "nodejs",
+    "id": "database",
+    "label": "Database Access and Configuration",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Database Access and Configuration. A dark server panel linked by three violet connection lines to a database cylinder. A large yellow foreground badge bears a black gear with small database-cylinder silhouette. Main idea: pooled database connections and server configuration.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-fee06e16-91a2-4482-b956-a19de6d1fbc5.png",
+    "url": "/images/topics/nodejs/database.png"
+  },
+  {
+    "technology": "sql",
+    "id": "queries",
+    "label": "Queries and Filtering",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Queries and Filtering. A dark data table panel with three rows, one row highlighted violet, and a large yellow foreground badge showing a bold black funnel icon. A small crisp violet magnifier appears beside the selected row. Main idea: querying and filtering table rows.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-1c834356-f8df-4473-a7ba-774ebb899705.png",
+    "url": "/images/topics/sql/queries.png"
+  },
+  {
+    "technology": "sql",
+    "id": "relations",
+    "label": "Joins and Grouping",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Joins and Grouping. Two dark miniature data table panels with visible column/row grids connected by violet key lines that converge into a joined result table. A large yellow foreground badge shows a black chain-link symbol. Main idea: relational joins.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-c6016129-61e9-4552-b8e8-38c2c236c7e2.png",
+    "url": "/images/topics/sql/relations.png"
+  },
+  {
+    "technology": "sql",
+    "id": "transactions",
+    "label": "Transactions and Indexes",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Transactions and Indexes. A dark database cylinder with a violet circular transaction arrow and a neat index tab motif beside it. A large yellow foreground badge shows a black checkmark inside a shield. Main idea: committed transactions, consistency and indexed lookup.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-2810d27a-4f6b-439d-bd8f-39a525aaaa65.png",
+    "url": "/images/topics/sql/transactions.png"
+  },
+  {
+    "technology": "python",
+    "id": "basics",
+    "label": "Python Basics",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Python Basics. A dark code editor with sparse abstract violet syntax strokes and a large yellow foreground badge bearing a black simplified recognizable Python two-snake mark. Main idea: core Python language. No other text.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-2a591533-77ad-4b62-ab81-d964ad8b0603.png",
+    "url": "/images/topics/python/basics.png"
+  },
+  {
+    "technology": "python",
+    "id": "collections",
+    "label": "Collections and Iteration",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Collections and Iteration. A dark editor panel displaying three clean bracketed rows: [ ] containing three blocks, { } containing two key-value pairs as connected shapes, and ( ) containing two blocks. A violet loop arrow surrounds the rows. Large yellow foreground badge bears a black stacked-list icon. Main idea: collections and iteration.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-aa33df64-e164-421b-880b-c5aa47086760.png",
+    "url": "/images/topics/python/collections.png"
+  },
+  {
+    "technology": "python",
+    "id": "functions",
+    "label": "Functions and Errors",
+    "prompt": "Use case: stylized-concept. Generate ONE square raster illustration for a programming topic card. Input image is STYLE REFERENCE ONLY: closely match its charcoal seamless background #16171d, graphite editor panel with rounded corners and three top dots, large clean yellow foreground badge, black bold symbol and restrained violet syntax accents. Same composition scale, subtle dimensional shadows, smooth surfaces and crisp graphical silhouettes. Subject fills central 80% of image and reads clearly at 220px thumbnail. Keep illustrations cohesive with this existing course asset while changing subject for specified topic. NO white margins, no titles, no paragraphs, no random labels, no watermark, no neon outlines, no grain, no childish toy blocks. Main scene is one dark panel and one principal yellow badge, supporting topic motifs behind or alongside it.  Topic: Functions and Errors. A dark editor panel with sparse function syntax strokes, a violet input-to-output arrow and a small warning triangle off a branch. Large yellow foreground badge has exact black symbol f(x). Main idea: Python functions and exception handling.",
+    "source": "/Users/nikita/.codex/generated_images/01a1cfc1-5e4a-78c2-a892-9d481824c62e/exec-c4709d34-ada7-4f1b-9adc-fa7cd14494cb.png",
+    "url": "/images/topics/python/functions.png"
+  }
+]

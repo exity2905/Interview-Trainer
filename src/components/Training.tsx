@@ -2,6 +2,7 @@ import styles from "./Training.module.css"
 import buttons from "../styles/buttons.module.css"
 import QuestionCard from "./QuestionCard"
 import { useState } from "react"
+import { useParams } from "react-router-dom"
 import type { Question, Rating } from "../quiz.type"
 import type { Topic } from "../quiz.type"
 import Finish from "./Finish"
@@ -20,7 +21,9 @@ export default function Training() {
   const [isLoading, setIsLoading] = useState<boolean>(false)
   const [isError, setIsError] = useState<boolean>(false)
 
+  const { technology } = useParams();
 
+  
 
   function handleFinish() {
     setCurrentQuestion(0)
@@ -37,7 +40,7 @@ export default function Training() {
     try {
       setIsError(false)
       setIsLoading(true)
-      const response = await fetch(`http://localhost:3001/questions?topic=${topic}`)
+      const response = await fetch(`http://localhost:3001/questions?technology=${technology}&topic=${topic}`)
 
       if (!response.ok) {
         throw new Error("Failed to load questions");

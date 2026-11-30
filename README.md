@@ -1,75 +1,82 @@
-# React + TypeScript + Vite
+# Interview Trainer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack learning project for practising technical interview questions. Choose a technology and topic, answer questions, reveal explanations, and assess your understanding.
 
-Currently, two official plugins are available:
+The project is under active development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Eight technologies: JavaScript, TypeScript, React, HTML, CSS, Node.js, SQL, and Python.
+- Topics loaded from PostgreSQL for the selected technology.
+- Questions filtered by technology and topic on the server.
+- Answer explanations and self-assessment: Good, Partially, or Bad.
+- Previous/next navigation and a session results summary.
+- Illustrated topic cards with a responsive grid layout.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Self-assessment is manual; the application does not automatically evaluate answers.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Frontend:** React, TypeScript, React Router, Vite, CSS Modules.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Backend:** Node.js, Express, TypeScript.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Database:** PostgreSQL, accessed with node-postgres (`pg`).
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## How It Works
 
+1. Select a technology.
+2. Select one of its topics.
+3. Start a training session.
+4. Think through your answer, reveal the explanation, and rate your understanding.
+5. Review your results at the end of the session.
+
+The backend provides endpoints for technologies, topics, and questions. Question queries use SQL parameters to filter results by the selected technology and topic.
+
+## Running Locally
+
+Requirements: Node.js, npm, and PostgreSQL.
+
+### Database
+
+Create a PostgreSQL database named `interview_trainer` and configure the connection in `server/src/db.ts` for your local environment.
+
+The application requires populated `technologies`, `topics`, and `questions` tables. Database setup and seed scripts are not currently included in the repository, so this step requires manual preparation.
+
+### Backend
+
+From the project root:
+
+```bash
+cd server
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+The API runs at `http://localhost:3001`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Frontend
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+In a separate terminal, from the project root:
 
+```bash
+npm install
+npm run dev
 ```
+
+Open `http://localhost:5173`.
+
+The current configuration uses local development addresses; a hosted version requires deployment configuration.
+
+## AI-Assisted Content
+
+Artificial intelligence was used to generate interview questions and answer explanations, as well as illustrations for topic cards.
+
+
+## Planned Improvements
+
+- Include database setup and seed scripts.
+- Improve loading, error, and empty states.
+- Improve accessibility and mobile layouts.
+- Deploy a live demo.
+- Expand and review the question collection.

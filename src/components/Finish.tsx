@@ -3,7 +3,8 @@ import type { Rating } from "../quiz.type"
 
 type FinishProps = {
     ratings: Record<number, Rating>,
-    onFinish: () => void
+    onFinish: () => void,
+    onRepeat: () => void
 }
 
 export default function Finish(props : FinishProps){
@@ -26,6 +27,7 @@ export default function Finish(props : FinishProps){
             <p>Good: {goodCount}</p>
             <p>Partially: {partiallyCount}</p>
             <p>Bad: {badCount}</p>
+            <button onClick={props.onRepeat}>Repeat problematic questions</button>
             <button onClick={props.onFinish}>Start Again</button>
         </section>
     )

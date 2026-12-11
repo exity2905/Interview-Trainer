@@ -49,7 +49,6 @@ export default function Training() {
       const data = await response.json()
 
       setQuestions(data)
-
       setSelectedTopic(topic)
       setIsStart(false)
       setIsLoading(false)
@@ -62,6 +61,10 @@ export default function Training() {
     }
 
   }
+
+  
+
+  
 
   if (isLoading) {
     return <p>Loading...</p>
@@ -86,12 +89,35 @@ export default function Training() {
     )
   }
 
-  if (isFinished) {
-    return <Finish ratings={ratings} onFinish={handleFinish} />
-  }
+  
   const filtredQuestions = questions.filter(question => {
     return question.topic === selectedTopic
   })
+
+  function handleRepeat(){
+    const problematicQuestions = filtredQuestions.filter(question => {
+      const rating = ratings[question.id]
+      return rating === "bad" || rating === "partially"
+    })
+
+    if(problematicQuestions.length === 0) return
+    
+    setQuestions(problematicQuestions)
+    setCurrentQuestion(0)
+    setAnswerShowed(false)
+    setRatings({})
+    setIsfinished(false)
+  }
+
+ 
+
+  if (isFinished) {
+    return <Finish ratings={ratings} onFinish={handleFinish} onRepeat={handleRepeat}/>
+  }
+
+  if (filtredQuestions.length === 0) {
+  return <p>No questions yet</p>;
+}
 
   const question = filtredQuestions[currentQuestion]
 

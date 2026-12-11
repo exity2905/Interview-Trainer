@@ -9,8 +9,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<TechnologySelect />}/>
         <Route path="/:technology" element={<Training />}/>
-      </Routes>
-      
+      </Routes> 
     </>
   )
 }

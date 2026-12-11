@@ -17,23 +17,42 @@ export default function Start(props: StartProps) {
 
     const [currentTopic, setCurrentTopic] = useState<Topic | null>(null)
     const [topics, setTopics] = useState<TopicItem[]>([])
+    const [isLoading, setIsLoading] = useState<boolean>(true)
+    const [isError, setIsError] = useState<boolean>(false)
 
     useEffect(() => {
         async function loadTopics() {
             try {
+                setIsLoading(true)
+                setIsError(false)
                 const response = await fetch(`http://localhost:3001/topics?technology=${technology}`)
                 if (!response.ok) {
-                    throw new Error("Failed to load questions");
+                    throw new Error("Failed to load topics");
                 }
                 const data = await response.json()
                 setTopics(data)
             } catch (error) {
+                setIsError(true)
                 console.error("Failed to load topics:", error);
+            }finally{
+                setIsLoading(false)
             }
         }
         loadTopics()
         
     }, [technology])
+
+    if(isLoading){
+        return <p>Loading...</p>
+    }
+
+    if(isError){
+        return <p>Failed to load topics</p>
+    }
+
+    if(topics.length === 0){
+        return <p>No topics yet</p>
+    }
 
     return (
         <section>
